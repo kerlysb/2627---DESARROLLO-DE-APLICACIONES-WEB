@@ -1,0 +1,31 @@
+:root {
+    --azul-oscuro: #0b2545;
+    --azul-medio: #134b7a;
+    --turquesa: #19c3c3;
+    --turquesa-oscuro: #12a3a3;
+    --turquesa-claro: #eefafa;
+    --gris-claro: #f5f8fb;
+    --texto: #1b2a41;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    color: var(--texto);
+    background-color: #ffffff;
+}
+
+h2 {
+    color: var(--azul-oscuro);
+    font-weight: 700;
+    border-bottom: 3px solid var(--turquesa);
+    padding-bottom: 6px;
+    margin-bottom: 20px;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
