@@ -58,3 +58,50 @@ section {
 .barra-navegacion .nav-link:hover {
     color: var(--turquesa);
 }
+.inicio-hero {
+    background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-medio));
+    color: #ffffff;
+    box-shadow: 0 6px 16px rgba(11, 37, 69, 0.35);
+}
+
+.inicio-hero h2 {
+    color: #ffffff;
+    display: inline-block;
+}
+
+.btn-turquesa {
+    background-color: var(--turquesa);
+    border-color: var(--turquesa);
+    color: var(--azul-oscuro);
+    font-weight: 600;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.btn-turquesa:hover {
+    background-color: var(--turquesa-oscuro);
+    border-color: var(--turquesa-oscuro);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.btn-azul {
+    background-color: var(--azul-oscuro);
+    border-color: var(--azul-oscuro);
+    color: #ffffff;
+}
+
+.btn-azul:hover {
+    background-color: var(--azul-medio);
+    border-color: var(--azul-medio);
+    color: #ffffff;
+}
+
+.btn-outline-azul {
+    border-color: var(--azul-oscuro);
+    color: var(--azul-oscuro);
+}
+
+.btn-outline-azul:hover {
+    background-color: var(--azul-oscuro);
+    color: #ffffff;
+}
