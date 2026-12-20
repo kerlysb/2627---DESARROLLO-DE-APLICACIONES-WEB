@@ -151,3 +151,32 @@ section {
     overflow: hidden;
     box-shadow: 0 4px 12px rgba(11, 37, 69, 0.3);
 }
+.formulario-contacto {
+    background-color: var(--gris-claro);
+    border: 1px solid #dbe7ee;
+    border-radius: 12px;
+}
+
+.formulario-contacto .form-control:focus {
+    border-color: var(--turquesa);
+    box-shadow: 0 0 0 0.2rem rgba(25, 195, 195, 0.25);
+}
+
+.info-lateral {
+    background-color: var(--turquesa-claro);
+    border-left: 5px solid var(--turquesa);
+    border-radius: 0 12px 12px 0;
+    position: sticky;
+    top: 80px;
+}
+
+.info-lateral h2 {
+    border-bottom: 0;
+    margin-bottom: 12px;
+}
+
+.pie-sitio {
+    background-color: var(--azul-oscuro);
+    color: #ffffff;
+    border-top: 4px solid var(--turquesa);
+}
