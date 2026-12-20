@@ -230,3 +230,26 @@ section {
         padding: 1.25rem;
     }
 }
+@media (min-width: 1025px) {
+    .encabezado-sitio h1 {
+        font-size: 3rem;
+    }
+
+    .inicio-hero {
+        padding: 4rem 3rem !important;
+    }
+
+    .inicio-hero .lead {
+        font-size: 1.35rem;
+    }
+
+    .barra-navegacion .nav-link {
+        margin-left: 12px;
+    }
+
+    .info-lateral {
+        position: sticky;
+        top: 80px;
+    }
+}
+
