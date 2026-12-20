@@ -180,3 +180,21 @@ section {
     color: #ffffff;
     border-top: 4px solid var(--turquesa);
 }
+@media (max-width: 767px) {
+    .encabezado-sitio h1 {
+        font-size: 1.9rem;
+    }
+
+    .inicio-hero {
+        padding: 2rem 1rem !important;
+    }
+
+    .info-lateral {
+        position: static;
+        border-radius: 12px;
+    }
+
+    .precio {
+        font-size: 1.2rem;
+    }
+}
