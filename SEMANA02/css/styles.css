@@ -180,13 +180,27 @@ section {
     color: #ffffff;
     border-top: 4px solid var(--turquesa);
 }
-@media (max-width: 767px) {
+@media (max-width: 600px) {
     .encabezado-sitio h1 {
-        font-size: 1.9rem;
+        font-size: 1.8rem;
+    }
+
+    .lema {
+        font-size: 0.9rem;
     }
 
     .inicio-hero {
         padding: 2rem 1rem !important;
+    }
+
+    .inicio-hero .btn {
+        display: block;
+        width: 100%;
+        margin: 10px 0 !important;
+    }
+
+    .precio {
+        font-size: 1.2rem;
     }
 
     .info-lateral {
@@ -194,7 +208,25 @@ section {
         border-radius: 12px;
     }
 
-    .precio {
-        font-size: 1.2rem;
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+    .encabezado-sitio h1 {
+        font-size: 2.2rem;
+    }
+
+    .inicio-hero {
+        padding: 3rem 2rem !important;
+    }
+
+    .info-lateral {
+        position: static;
+        border-radius: 12px;
+    }
+
+    .tarjeta-servicio .card-body {
+        padding: 1.25rem;
     }
 }
