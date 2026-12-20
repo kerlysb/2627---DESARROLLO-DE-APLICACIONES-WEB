@@ -5,96 +5,221 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Impulsa Digital | Desarrollo de Aplicaciones Web</title>
     <link rel="icon" type="image/jpeg" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_W27ngYeROYnA-l2K5r7UlBB1PtsgwYQn2WxAM8ikhw&s=10">
-    <style>
-        * { box-sizing: border-box; }
-        body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #1b2a41; background: #ffffff; line-height: 1.6; }
-        header { background: #0b2545; color: #ffffff; padding: 30px 20px; text-align: center; }
-        header h1 { margin: 0 0 8px; font-size: 2.4rem; }
-        header p { margin: 0; color: #19c3c3; font-style: italic; }
-        nav { background: #19c3c3; text-align: center; padding: 12px; }
-        nav a { color: #0b2545; font-weight: bold; text-decoration: none; margin: 0 14px; }
-        nav a:hover { text-decoration: underline; }
-        .contenedor { max-width: 1100px; margin: 0 auto; padding: 20px; display: flex; flex-wrap: wrap; gap: 24px; }
-        main { flex: 3 1 600px; }
-        aside { flex: 1 1 260px; background: #eefafa; border-left: 5px solid #19c3c3; padding: 16px; align-self: flex-start; }
-        section { margin-bottom: 32px; }
-        h2 { color: #0b2545; border-bottom: 3px solid #19c3c3; padding-bottom: 6px; }
-        img, video { max-width: 100%; height: auto; border-radius: 8px; }
-        article { background: #f5f8fb; border-radius: 8px; padding: 12px 16px; margin-bottom: 14px; }
-        article h3 { margin-top: 0; color: #0b2545; }
-        iframe { width: 100%; max-width: 640px; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; }
-        footer { background: #0b2545; color: #ffffff; text-align: center; padding: 18px; }
-        a { color: #0b6e8a; }
-    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header>
+
+    <header class="encabezado-sitio text-center p-4">
         <h1>Impulsa Digital</h1>
-        <p>Tu negocio crece, la tecnología te impulsa.</p>
+        <p class="lema mb-0">Tu negocio crece, la tecnología te impulsa.</p>
     </header>
-    <nav>
-        <a href="#inicio">Inicio</a>
-        <a href="#quienes-somos">Quiénes Somos</a>
-        <a href="#servicios">Servicios</a>
-        <a href="#contacto">Contacto</a>
+
+    <nav class="navbar navbar-expand-lg navbar-dark barra-navegacion sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">Impulsa Digital</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#video">Video</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
     </nav>
-    <div class="contenedor">
 
-        <main>
+    <div class="container my-4">
+        <div class="row g-4">
 
-            <section id="inicio">
-                <h2>Inicio</h2>
-                <p>Bienvenido a Impulsa Digital, una plataforma web de soluciones tecnológicas para impulsar y administrar pequeños emprendimientos y negocios. Te ayudamos a tener catálogos digitales, publicidad atractiva y un control ordenado de tus ventas, con servicios accesibles y una atención cercana.</p>
-            </section>
-            <section id="quienes-somos">
-                <h2>Quiénes Somos</h2>
-                <p>Impulsa Digital es un emprendimiento de servicios tecnológicos y digitales ubicado en Samborondón, provincia del Guayas, Ecuador. Nace para ayudar a los pequeños negocios que ofrecen buenos productos, pero no cuentan con catálogos digitales, publicidad atractiva ni un registro ordenado de sus ventas e inventarios.</p>
-                <p>Nuestra misión es brindar soluciones tecnológicas accesibles, personalizadas e innovadoras que faciliten el crecimiento, la organización y la competitividad de cada emprendedor. Trabajamos con atención virtual y visitas coordinadas, siguiendo un proceso que va del diagnóstico al seguimiento. Además, capacitamos a nuestros clientes para que aprendan a usar las herramientas por sí mismos.</p>
-                <p>Para el año 2030 queremos ser un aliado confiable de los emprendimientos de Samborondón y Guayaquil. Nuestro lema es: Tu negocio crece, la tecnología te impulsa.</p>
-                <img src="https://www.dropbox.com/scl/fi/hhiqoxszvr92lo70tavn8/ID.png?rlkey=915ckqlgllr8yb47tee9x3d08&st=l9kx2f2h&raw=1" alt="Imagen de Impulsa Digital" width="600">
-            </section>
-            <section id="servicios">
-                <h2>Servicios</h2>
-                <p>Ofrecemos tres paquetes y un servicio de asesoría individual, personalizables según las necesidades de cada negocio:</p>
-                <ul>
-                    <li><strong>Paquete Emprende (USD $35):</strong> WhatsApp Business, catálogo digital básico, logotipo sencillo, tarjeta digital y asesoría básica de uso.</li>
-                    <li><strong>Paquete Crece (USD $90):</strong> catálogo digital, ocho diseños publicitarios, códigos QR, configuración de redes sociales y asesoría básica de promoción.</li>
-                    <li><strong>Paquete Organiza (USD $65):</strong> registro de ventas, inventario y gastos en Excel, reporte básico y capacitación para usar las herramientas.</li>
-                    <li><strong>Asesoría tecnológica (USD $20 por sesión):</strong> aprendizaje individual sobre aplicaciones, inteligencia artificial, redes sociales y productividad.</li>
-                </ul>
-                <article>
-                    <h3>Nuestro proceso de trabajo</h3>
-                    <p>Contacto, diagnóstico, propuesta, aprobación, desarrollo, entrega y seguimiento: siete pasos para que cada solución se adapte a tu negocio.</p>
-                </article>
-            </section>
-            <section id="video">
-                <h2>Así impulsamos tu negocio</h2>
-                <iframe src="https://www.youtube.com/embed/V8JexbjTxWQ" title="Video catálogo de WhatsApp para ventas" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                <p>Mira cómo un catálogo en WhatsApp Business ayuda a un pequeño negocio a mostrar sus productos y vender más.</p>            
-            </section>
-            <section id="contacto">
-                <h2>Contacto</h2>
-                <ul>
-                    <li>Correo electrónico: <a href="mailto:impulsadigital@gmail.com">impulsadigital@gmail.com</a></li>
-                    <li>Teléfono: <a href="tel:+593987781604">+593 987 781 604</a></li>
-                    <li>Dirección: Samborondón, provincia del Guayas, Ecuador</li>
-                    <li>Instagram: <a href="https://www.instagram.com/impulsadigital.ec" target="_blank" rel="noopener">@impulsadigital.ec</a></li>
-                    <li>Facebook: <a href="https://www.facebook.com/share/1CvWPY1uaP/" target="_blank" rel="noopener">Impulsa Digital Ecuador</a></li>
-                </ul>
-            </section>
-        </main>
-        <aside>
-            <h2>Información útil</h2>
-            <h3>Horario de atención</h3>
-            <p>Lunes a viernes: 09:00 a 17:00<br>Sábados: Previa Cita</p>
-            <h3>Promoción de lanzamiento</h3>
-            <p>Descuentos para clientes nuevos y por contratar varios servicios.</p>
-            <h3>Modalidad</h3>
-            <p>Atención virtual y visitas coordinadas en Samborondón y sectores cercanos.</p>
-        </aside>
+            <main class="col-lg-9">
+
+                <section id="inicio" class="inicio-hero text-center p-5 mb-4 rounded-3">
+                    <h2>Inicio</h2>
+                    <p class="lead">Bienvenido a Impulsa Digital, una plataforma web de soluciones tecnológicas para impulsar y administrar pequeños emprendimientos y negocios. Te ayudamos a tener catálogos digitales, publicidad atractiva y un control ordenado de tus ventas, con servicios accesibles y una atención cercana.</p>
+                    <a href="#servicios" class="btn btn-turquesa btn-lg m-3">Ver servicios</a>
+                    <a href="#contacto" class="btn btn-outline-light btn-lg m-3">Contáctanos</a>
+                </section>
+
+                <section id="quienes-somos" class="mb-5">
+                    <h2>Quiénes Somos</h2>
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-7">
+                            <p>Impulsa Digital es un emprendimiento de servicios tecnológicos y digitales ubicado en Samborondón, provincia del Guayas, Ecuador. Nace para ayudar a los pequeños negocios que ofrecen buenos productos, pero no cuentan con catálogos digitales, publicidad atractiva ni un registro ordenado de sus ventas e inventarios.</p>
+                            <p>Nuestra misión es brindar soluciones tecnológicas accesibles, personalizadas e innovadoras que faciliten el crecimiento, la organización y la competitividad de cada emprendedor. Trabajamos con atención virtual y visitas coordinadas, siguiendo un proceso que va del diagnóstico al seguimiento. Además, capacitamos a nuestros clientes para que aprendan a usar las herramientas por sí mismos.</p>
+                            <p>Para el año 2030 queremos ser un aliado confiable de los emprendimientos de Samborondón y Guayaquil. Nuestro lema es: Tu negocio crece, la tecnología te impulsa.</p>
+                        </div>
+                        <div class="col-md-5">
+                            <img src="https://www.dropbox.com/scl/fi/hhiqoxszvr92lo70tavn8/ID.png?rlkey=915ckqlgllr8yb47tee9x3d08&st=l9kx2f2h&raw=1" alt="Imagen de Impulsa Digital" class="img-fluid imagen-destacada">
+                        </div>
+                    </div>
+                </section>
+
+                <section id="servicios" class="mb-5">
+                    <h2>Servicios</h2>
+                    <p>Ofrecemos tres paquetes y un servicio de asesoría individual, personalizables según las necesidades de cada negocio:</p>
+                    <div class="row row-cols-1 row-cols-md-2 g-3">
+
+                        <div class="col">
+                            <div class="card tarjeta-servicio h-100">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">Paquete Emprende</h3>
+                                    <p class="precio">USD $35</p>
+                                    <ul class="list-unstyled">
+                                        <li>WhatsApp Business</li>
+                                        <li>Catálogo digital básico</li>
+                                        <li>Logotipo sencillo y tarjeta digital</li>
+                                        <li>Asesoría básica de uso</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="#contacto" class="btn btn-turquesa">Lo quiero</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card tarjeta-servicio h-100">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">Paquete Crece</h3>
+                                    <p class="precio">USD $90</p>
+                                    <ul class="list-unstyled">
+                                        <li>Catálogo digital</li>
+                                        <li>Ocho diseños publicitarios</li>
+                                        <li>Códigos QR</li>
+                                        <li>Configuración de redes sociales</li>
+                                        <li>Asesoría básica de promoción</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="#contacto" class="btn btn-turquesa">Lo quiero</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card tarjeta-servicio h-100">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">Paquete Organiza</h3>
+                                    <p class="precio">USD $65</p>
+                                    <ul class="list-unstyled">
+                                        <li>Registro de ventas, inventario y gastos en Excel</li>
+                                        <li>Reporte básico</li>
+                                        <li>Capacitación para usar las herramientas</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="#contacto" class="btn btn-turquesa">Lo quiero</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card tarjeta-servicio h-100">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">Asesoría tecnológica</h3>
+                                    <p class="precio">USD $20 por sesión</p>
+                                    <ul class="list-unstyled">
+                                        <li>Aprendizaje individual sobre aplicaciones</li>
+                                        <li>Inteligencia artificial</li>
+                                        <li>Redes sociales y productividad</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="#contacto" class="btn btn-turquesa">Lo quiero</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <article class="proceso p-3 mt-4">
+                        <h3 class="h5">Nuestro proceso de trabajo</h3>
+                        <p class="mb-0">Contacto, diagnóstico, propuesta, aprobación, desarrollo, entrega y seguimiento: siete pasos para que cada solución se adapte a tu negocio.</p>
+                    </article>
+                </section>
+
+                <section id="video" class="mb-5">
+                    <h2>Así impulsamos tu negocio</h2>
+                    <div class="ratio ratio-16x9 video-contenedor">
+                        <iframe src="https://www.youtube.com/embed/V8JexbjTxWQ" title="Video catálogo de WhatsApp para ventas" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <p class="mt-3">Mira cómo un catálogo en WhatsApp Business ayuda a un pequeño negocio a mostrar sus productos y vender más.</p>
+                </section>
+
+                <section id="contacto" class="mb-5">
+                    <h2>Contacto</h2>
+                    <div class="row g-4">
+
+                        <div class="col-md-7">
+                            <form class="formulario-contacto p-3" action="mailto:impulsadigital@gmail.com" method="post" enctype="text/plain">
+                                <div class="mb-3">
+                                    <label for="nombre" class="form-label">Nombre</label>
+                                    <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="correo" class="form-label">Correo electrónico</label>
+                                    <input type="email" class="form-control" id="correo" name="correo" placeholder="nombre@ejemplo.com" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="asunto" class="form-label">Asunto</label>
+                                    <input type="text" class="form-control" id="asunto" name="asunto" placeholder="¿Qué servicio te interesa?" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="mensaje" class="form-label">Mensaje</label>
+                                    <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu negocio" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-turquesa w-100">Enviar mensaje</button>
+                            </form>
+                        </div>
+
+                        <div class="col-md-5">
+                            <ul class="list-unstyled datos-contacto">
+                                <li class="mb-2"><strong>Correo electrónico:</strong> <a href="mailto:impulsadigital@gmail.com">impulsadigital@gmail.com</a></li>
+                                <li class="mb-2"><strong>Teléfono:</strong> <a href="tel:+593987781604">+593 987 781 604</a></li>
+                                <li class="mb-2"><strong>Dirección:</strong> Samborondón, provincia del Guayas, Ecuador</li>
+                                <li class="mb-2"><strong>Instagram:</strong> <a href="https://www.instagram.com/impulsadigital.ec" target="_blank" rel="noopener">@impulsadigital.ec</a></li>
+                                <li class="mb-2"><strong>Facebook:</strong> <a href="https://www.facebook.com/share/1CvWPY1uaP/" target="_blank" rel="noopener">Impulsa Digital Ecuador</a></li>
+                            </ul>
+                            <div class="d-grid gap-2">
+                                <a href="mailto:impulsadigital@gmail.com" class="btn btn-azul">Escribir un correo</a>
+                                <a href="https://www.instagram.com/impulsadigital.ec" class="btn btn-outline-azul" target="_blank" rel="noopener">Instagram</a>
+                                <a href="https://www.facebook.com/share/1CvWPY1uaP/" class="btn btn-outline-azul" target="_blank" rel="noopener">Facebook</a>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Samborondón+Guayas+Ecuador" class="btn btn-outline-azul" target="_blank" rel="noopener">Ver ubicación</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+            </main>
+
+            <aside class="col-lg-3">
+                <div class="info-lateral p-3">
+                    <h2 class="h5">Información útil</h2>
+                    <h3 class="h6">Horario de atención</h3>
+                    <p>Lunes a viernes: 09:00 a 17:00<br>Sábados: Previa Cita</p>
+                    <h3 class="h6">Promoción de lanzamiento</h3>
+                    <p>Descuentos para clientes nuevos y por contratar varios servicios.</p>
+                    <h3 class="h6">Modalidad</h3>
+                    <p class="mb-0">Atención virtual y visitas coordinadas en Samborondón y sectores cercanos.</p>
+                </div>
+            </aside>
+
+        </div>
     </div>
-    <footer>
-        <p>Kerly Suárez | Desarrollo de Aplicaciones Web | 2026</p>
+
+    <footer class="pie-sitio text-center p-3">
+        <p class="mb-0">Kerly Suárez | Desarrollo de Aplicaciones Web | 2026</p>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
