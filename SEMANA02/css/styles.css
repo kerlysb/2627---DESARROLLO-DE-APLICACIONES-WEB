@@ -105,3 +105,49 @@ section {
     background-color: var(--azul-oscuro);
     color: #ffffff;
 }
+.imagen-destacada {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(11, 37, 69, 0.3);
+}
+
+.tarjeta-servicio {
+    border: 1px solid #dbe7ee;
+    border-top: 4px solid var(--turquesa);
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(11, 37, 69, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(11, 37, 69, 0.25);
+}
+
+.tarjeta-servicio .card-title {
+    color: var(--azul-oscuro);
+    font-weight: 700;
+}
+
+.tarjeta-servicio .card-footer {
+    background-color: transparent;
+    border-top: 0;
+    padding-bottom: 16px;
+}
+
+.precio {
+    color: var(--turquesa-oscuro);
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.proceso {
+    background-color: var(--gris-claro);
+    border-left: 4px solid var(--turquesa);
+    border-radius: 8px;
+}
+
+.video-contenedor {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(11, 37, 69, 0.3);
+}
